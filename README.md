@@ -52,6 +52,8 @@
 
 
 ## Output:
+<img width="999" height="542" alt="Screenshot 2026-12-05 102900" src="https://github.com/user-attachments/assets/d2b350fa-04d3-4d15-9975-d5795d37814c" />
+
 <img width="911" height="501" alt="Screenshot 2026-12-05 102946" src="https://github.com/user-attachments/assets/88fa65f4-0b0c-467a-9ca0-ba1b13b757c8" />
 <img width="991" height="200" alt="Screenshot 2026-12-05 102929" src="https://github.com/user-attachments/assets/ea20916b-4805-4f1e-8b47-a8d2abdd6b3c" />
 
