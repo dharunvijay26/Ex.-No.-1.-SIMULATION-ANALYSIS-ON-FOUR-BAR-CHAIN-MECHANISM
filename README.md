@@ -11,13 +11,12 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/03952954-387e-4fd3-a1a0-a8dd4b82ae07)
 
 ## REQUIREMENTS:
-###  ●	Mech Analyzer software.
+###  ●	Virtual Lab software.
 ###  ●	Processor: Minimum 1.5 GHz
 ###  ●	RAM: Minimum 512 MB
 ###  ●	Operating System: Windows XP, Windows Vista, Windows 7, Windows 8 or higher.
 ###  ●	Dependencies: Microsoft .Net 2.0 framework
-###  ●	Mini Drafter.
-###  ●	Geometry instruments.
+
 
 ## PROCEDURE:
 ###   1. Draw a horizontal line AD of length 120 mm. 
@@ -53,10 +52,13 @@
 
 
 ## Output:
+<img width="911" height="501" alt="Screenshot 2026-12-05 102946" src="https://github.com/user-attachments/assets/88fa65f4-0b0c-467a-9ca0-ba1b13b757c8" />
+<img width="991" height="200" alt="Screenshot 2026-12-05 102929" src="https://github.com/user-attachments/assets/ea20916b-4805-4f1e-8b47-a8d2abdd6b3c" />
 
 
-### Name:
-### Register Number: 
+
+### Name:Dharun Vijay RV
+### Register Number:26019647 
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
